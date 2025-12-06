@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/home/new/Universal-Unit/Universal-Unit/Universal-Unit/Content/Fonts/Arial.spritefont</SourceFile>
+  <SourceTime>2025-10-20T17:58:52+04:00</SourceTime>
+  <DestFile>/home/new/Universal-Unit/Universal-Unit/Universal-Unit/Content/bin/DesktopGL/Content/Fonts/Arial.xnb</DestFile>
+  <DestTime>2025-12-06T00:46:01.8185252+04:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2025-10-20T18:25:32+04:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2025-10-20T18:25:32+04:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
